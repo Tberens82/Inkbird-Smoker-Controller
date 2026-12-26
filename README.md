@@ -9,6 +9,9 @@
   Local Bluetooth + Wi-Fi · pit control · probe alerts · HACS
 </p>
 
+> **Fork notice:** this is a fork of the Inkbird Smoker Controller integration, edited from the original to add Wi-Fi support for the ISC-027BW.
+> Original source code: [thijs0529/Inkbird-Smoker-Controller](https://github.com/thijs0529/Inkbird-Smoker-Controller). All credit for the original work goes to its author.
+
 <p align="center">
   <a href="https://hacs.xyz/docs/faq/custom_repositories"><img src="https://img.shields.io/badge/HACS-Custom-41BDF5.svg" alt="HACS"></a>
   <a href="https://github.com/thijs0529/Inkbird-Smoker-Controller/releases"><img src="https://img.shields.io/github/v/release/thijs0529/Inkbird-Smoker-Controller" alt="Release"></a>
